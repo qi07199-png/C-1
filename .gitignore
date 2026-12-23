@@ -1,0 +1,16 @@
+history.txt
+campus
+main
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+*.out
+*.log
+.vs/
+build/
+.vscode/*
+!.vscode/tasks.json
+.DS_Store
+Thumbs.db
